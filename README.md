@@ -1,6 +1,6 @@
 ## 👋 About Me
 
-Hi I'm Udan. I'm currently pursuing a bachelor's degree in Information Engineering at the Technical University of Munich, and in my free time, I try to learn as many new skills as possible, focusing on cybersecurity and AI. <br><br>
+Hi I'm Udan. I'm currently pursuing my bachelor's degree in Information Engineering at the Technical University of Munich, and in my free time, I try to learn as many new skills as possible, focusing on cybersecurity and AI. <br><br>
 
 ## 💻 Tools
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)<br><br>
